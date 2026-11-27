@@ -10,7 +10,7 @@ Full SHA-256 hashes and verification details are available in [checksums.md](che
 | `1.03_0` | `1.194` | `2000-01-13 14:17:00+09` | — | ✅ **602R** | A-chassis DTL-T10000, DTL-H10000 (v1, v3) |
 | `1.07/08` | `1.6` | `2000-04-06 12:45:46+09` | ✅ **002R** (`1.08_0`) | ✅ **003R** (`1.07_0`) | A-chassis: 002R = SCPH-10K/15K GH-003 with RF-amp (blacklisted DVD-Player 1.00); 003R = DTL-H10000 v2 |
 | `1.09_0` | `1.6` | `2000-10-13 21:22:24+09` | — | ✅ **751R** | A-chassis DTL-T10000H, DTL-T15000 |
-| `1.09_0 ??` | — | — | — | ❌ 009R | DTL-H10100 |
+| `1.07_80` | `1.6` | `2002-12-17 22:58:37+09` | — | ✅ **009R** | DTL-H10100 |
 
 ### MechaCon v2.xx Series (MD 1.39) — 256 KiB ROM (CXP102064)
 
@@ -23,7 +23,7 @@ Full SHA-256 hashes and verification details are available in [checksums.md](che
 | `2.06_x/2.07_1` | `1.30` | `2000-09-20 21:31:39+09` | ❌ 006R? | ✅ **102R** | ✅ **202R** | ❌ 302R | — | ❌ 703R | C and D chassis (SCPH-30001, SCPH-30004); 703R (v2.07_1, US region) used in DTL-H30001 and DTL-H30002 |
 | `2.12_x/2.13_1` | `1.36` | `2001-02-21 23:58:37+09` | ✅ **007R** | ✅ **103R** | ✅ **203R** | ❌ 303R | — | ✅ **752R** | D-chassis (SCPH-30000/1/4) & DTL-H30000 |
 | `2.14` | `1.45` | `2001-04-18 22:16:12+09` | ✅ **008R** | ✅ **104R** | — | — | — | — | D-chassis (SCPH-30000, SCPH-30001) |
-| `2.13_81` | `1.36` | `2002-11-27 20:14:57` | — | — | — | — | — | ✅ 704R?? | DTL-H30102, no photo |
+| `2.13_81` | `1.36` | `2002-11-27 20:14:57` | — | — | — | — | — | ✅ 704R?? | DTL-H30102, no chip label |
 | `2.13_81` | `1.36` | `2003-06-16 18:26:05+09` | — | — | — | — | — | ✅ **705R** | All DTL-H3010x models (DEX Multi-region) |
 
 ### MechaCon v3.xx Series (MD 1.39) — 192 KiB Native ROM (CXP103049)
